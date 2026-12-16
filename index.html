@@ -1094,6 +1094,12 @@ body.hr-home #stamp{display:none}
   body.ad-on #hrHud{top:50px !important;bottom:0 !important;height:auto !important}
   body.ad-on #topIcons{top:56px !important}
   body.ad-on #hrMenu{bottom:30px !important}
+
+  /* ===== native banner: bottom strip ===== */
+  #adNative{position:fixed;left:0;right:0;bottom:0;height:90px;overflow:hidden;display:none;z-index:71;
+    align-items:center;justify-content:center;background:rgba(6,20,36,.72)}
+  body.ad-on2 #adNative{display:flex}
+  body.ad-on2 #hrMenu{bottom:calc(90px + 5vh) !important}
 </style>
 </head>
 <script>
@@ -1478,10 +1484,10 @@ window.PTAG_LOCK="data:image/webp;base64,UklGRh4TAABXRUJQVlA4WAoAAAAQAAAAlwAAxwA
       </div>
       <div id="adBig">
 <script>
-  atOptions = { 'key' : '09044d52aad7dc159782c9c34ff6a16d', 'format' : 'iframe',
+  atOptions = { 'key' : '5c98cbc869d280aac80aec986e99a8a2', 'format' : 'iframe',
                 'height' : 250, 'width' : 300, 'params' : {} };
 </script>
-<script data-cfasync="false" src="https://bauval.org/22/09044d52aad7dc159782c9c34ff6a16d"></script>
+<script data-cfasync="false" src="https://bauval.org/22/5c98cbc869d280aac80aec986e99a8a2"></script>
 </div>
       <div id="goBtns"><button id="goRetry">RETRY</button><button id="goHome">HOME</button></div>
     </div>
@@ -4075,7 +4081,7 @@ function paint(){
 setInterval(paint,500); setTimeout(paint,800);
 })();
 </script>
-</body><script>
+<script>
 (function(){
 var TYPES=['speed','air','flip'], idx=0, left=3;
 function boot(){
@@ -4154,15 +4160,15 @@ function boot(){
 setInterval(boot,500); setTimeout(boot,600);
 })();
 </script>
-</body></body></body></body>
+
 
 <script>
-/* Adsterra zone 2643aefc... - loads only on a real web page (http/https).
+/* Adsterra popunder - loads only on a real web page (http/https).
    Skipped inside the APK / local file, where there is no domain for it to attach to. */
 (function(){
   if (!/^https?:$/.test(location.protocol)) return;
   var sc = document.createElement('script');
-  sc.src = 'https://abscloud.org/1/2643aefc26b3a31daa671616d5b0db8a';
+  sc.src = 'https://abscloud.org/1/b2610e28f9a49e3e3ca9735b05996f8a';
   sc.async = true;
   sc.setAttribute('data-cfasync', 'false');
   document.body.appendChild(sc);
@@ -4172,10 +4178,10 @@ setInterval(boot,500); setTimeout(boot,600);
 
 <div id="adBanner">
 <script>
-  atOptions = { 'key' : '51ab00d0cc1a75b83ec12318a82f60d3', 'format' : 'iframe',
+  atOptions = { 'key' : '203294d9805d4ddfa787893a5d3e23b4', 'format' : 'iframe',
                 'height' : 50, 'width' : 320, 'params' : {} };
 </script>
-<script data-cfasync="false" src="https://bauval.org/22/51ab00d0cc1a75b83ec12318a82f60d3"></script>
+<script data-cfasync="false" src="https://bauval.org/22/203294d9805d4ddfa787893a5d3e23b4"></script>
 </div>
 <script>
 /* only lift the bottom menu once the banner actually rendered (so the APK/local file stays untouched) */
@@ -4228,6 +4234,18 @@ setInterval(boot,500); setTimeout(boot,600);
   }
   window.addEventListener('pointerdown', land, {once:true});
   window.addEventListener('touchend', land, {once:true});
+})();
+</script>
+
+<div id="adNative"><div id="container-05055d7a1601361541c97ad30a7166eb"></div></div>
+<script>
+(function(){
+  if (!/^https?:$/.test(location.protocol)) return;
+  var n = document.createElement('script');
+  n.async = true; n.setAttribute('data-cfasync','false'); n.setAttribute('fetchpriority','high');
+  n.src = 'https://bauval.org/21/05055d7a1601361541c97ad30a7166eb';
+  document.body.appendChild(n);
+  document.body.classList.add('ad-on2');
 })();
 </script>
 </body>
