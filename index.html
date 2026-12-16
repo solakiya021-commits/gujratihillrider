@@ -1078,8 +1078,8 @@ body.hr-home #stamp{display:none}
   /* ---- 320x50 banner at the bottom of the garage screen ---- */
   #adBanner{position:fixed;left:0;right:0;bottom:0;height:50px;display:none;z-index:70;
     align-items:center;justify-content:center;background:rgba(6,20,36,.72)}
-  body.ad-on #adBanner{display:flex}
-  body.ad-on #hrMenu{bottom:54px !important}
+  body.ad-on.menu #adBanner{display:flex}
+  body.ad-on.menu #hrMenu{bottom:54px !important}
 
   /* ---- 300x250 banner inside the settings panel ---- */
   #adBig{margin:16px auto 8px;width:300px;height:250px;flex:0 0 auto;overflow:hidden;
@@ -1089,17 +1089,11 @@ body.hr-home #stamp{display:none}
   #adBanner{position:fixed !important;left:0;right:0;top:0 !important;bottom:auto !important;
     height:50px !important;overflow:hidden;display:none;z-index:70;
     align-items:center;justify-content:center;background:rgba(6,20,36,.72)}
-  body.ad-on #adBanner{display:flex}
-  body.ad-on #hrHome{top:50px !important;bottom:0 !important;height:auto !important}
-  body.ad-on #hrHud{top:50px !important;bottom:0 !important;height:auto !important}
-  body.ad-on #topIcons{top:56px !important}
-  body.ad-on #hrMenu{bottom:30px !important}
+  body.ad-on.menu #adBanner{display:flex}
+  body.ad-on.menu #hrHome{top:50px !important;bottom:0 !important;height:auto !important}
+    body.ad-on.menu #topIcons{top:56px !important}
+  body.ad-on.menu #hrMenu{bottom:30px !important}
 
-  /* ===== native banner: bottom strip ===== */
-  #adNative{position:fixed;left:0;right:0;bottom:0;height:90px;overflow:hidden;display:none;z-index:71;
-    align-items:center;justify-content:center;background:rgba(6,20,36,.72)}
-  body.ad-on2 #adNative{display:flex}
-  body.ad-on2 #hrMenu{bottom:calc(90px + 5vh) !important}
 </style>
 </head>
 <script>
@@ -4237,16 +4231,6 @@ setInterval(boot,500); setTimeout(boot,600);
 })();
 </script>
 
-<div id="adNative"><div id="container-05055d7a1601361541c97ad30a7166eb"></div></div>
-<script>
-(function(){
-  if (!/^https?:$/.test(location.protocol)) return;
-  var n = document.createElement('script');
-  n.async = true; n.setAttribute('data-cfasync','false'); n.setAttribute('fetchpriority','high');
-  n.src = 'https://bauval.org/21/05055d7a1601361541c97ad30a7166eb';
-  document.body.appendChild(n);
-  document.body.classList.add('ad-on2');
-})();
-</script>
+
 </body>
 </html>
