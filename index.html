@@ -1094,6 +1094,8 @@ body.hr-home #stamp{display:none}
     body.ad-on.menu #topIcons{top:56px !important}
   body.ad-on.menu #hrMenu{bottom:30px !important}
 
+
+  #stage{top:0 !important;transform:translateX(-50%) !important}
 </style>
 </head>
 <script>
@@ -1620,8 +1622,8 @@ function viewSize(){
 function resize(){
   var vs = viewSize();
   var sw = vs.w, sh = vs.h;
-  // fill the screen in whatever orientation the phone is in
-  W = Math.round(sw); H = Math.round(sh);
+  // leave room for the browser's own bottom bar so nothing gets covered
+  W = Math.round(sw * 0.98); H = Math.round(sh * 0.86);
   var st = document.getElementById('stage');
   if (st){ st.style.width = W+'px'; st.style.height = H+'px'; }
   document.body.classList.remove('portrait');
